@@ -22,7 +22,7 @@ npm run preview
 
 The contact form sends mail through [EmailJS](https://www.emailjs.com/) (same approach as `portfolio-new`).
 
-1. Connect a Gmail service in EmailJS that delivers to **`zwemhanhtet2004@gmail.com`**.
+1. Connect a Gmail service in EmailJS that delivers to **`zwemhanhtet.dev@gmail.com`**.
 2. Template variables must match: `{{name}}`, `{{email}}`, `{{title}}`, `{{message}}`, `{{time}}`.
 3. Set **Reply To** to `{{email}}`.
 4. Add env vars (Vite prefix):

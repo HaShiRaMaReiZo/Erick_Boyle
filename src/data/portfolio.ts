@@ -42,13 +42,13 @@ export const portfolio = {
   social: {
     github: 'https://github.com/HaShiRaMaReiZo',
     linkedin: 'https://www.linkedin.com/in/zwe-mhan-htet-302791455/',
-    email: 'mailto:zwemhanhtet2004@gmail.com',
+    email: 'mailto:zwemhanhtet.dev@gmail.com',
     telegram: 'https://t.me/erickboyle',
     instagram: 'https://www.instagram.com/erick_boyle_2004',
     viber: 'viber://chat?number=+959792627041',
   },
   contact: {
-    email: 'zwemhanhtet2004@gmail.com',
+    email: 'zwemhanhtet.dev@gmail.com',
     phone: '+95 9792627041',
     location: 'Yangon, Myanmar',
   },
