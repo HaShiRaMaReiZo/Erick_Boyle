@@ -41,7 +41,7 @@ export const portfolio = {
   videoSrc: '/videos/hero-loop.orig.mp4',
   social: {
     github: 'https://github.com/HaShiRaMaReiZo',
-    linkedin: 'https://www.linkedin.com/in/zwe-mann-htet',
+    linkedin: 'https://www.linkedin.com/in/zwe-mhan-htet-302791455/',
     email: 'mailto:zwemhanhtet2004@gmail.com',
     telegram: 'https://t.me/erickboyle',
     instagram: 'https://www.instagram.com/erick_boyle_2004',
